@@ -10,7 +10,7 @@ publish = false
 
 [dependencies]
 # Parsing and AST
-oxc = { version = "0.114", features = ["ast_visit", "semantic"] }
+oxc = { version = "0.115", features = ["ast_visit", "semantic"] }
 
 # Error handling
 miette = { version = "7", features = ["fancy"] }
